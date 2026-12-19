@@ -947,7 +947,7 @@ packages:
       <<: *default_context
       static:
         <<: *default_static_context
-        version: 2.1.0
+        version: 2.1.1
         license: MIT
         URL: https://github.com/kuskoman/logstash-exporter
         package: logstash-exporter-linux
