@@ -56,7 +56,8 @@ squid_exporter \
 dellhw_exporter \
 exim_exporter \
 systemd_exporter \
-logstash_exporter
+logstash_exporter \
+smartctl_exporter
 
 .PHONY: $(MANUAL) $(AUTO_GENERATED)
 

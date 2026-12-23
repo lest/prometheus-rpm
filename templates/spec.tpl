@@ -35,6 +35,9 @@ BuildRequires: systemd-rpm-macros
 %endif
 %{?systemd_requires}
 Requires(pre): shadow-utils
+{%- for require in requires|d([]) %}
+Requires: {{ require }}
+{%- endfor %}
 %if 0%{?el6} || 0%{?el5}
 Requires(post): chkconfig
 Requires(preun): chkconfig
